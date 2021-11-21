@@ -13,3 +13,7 @@ Test Equity is one of several GW Instek dealers in USA.
 
 SCPI cheat sheet goes here?
 
+[pyserial documents](https://pyserial.readthedocs.io/en/latest/)
+
+pyserial library is vital to the USB-serial interface.  pyserial methods do the opening, reading and writing of the port.
+
